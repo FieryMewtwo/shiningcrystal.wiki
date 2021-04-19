@@ -1,0 +1,1 @@
+[Pokémon CrazyCrystal](github.com/FieryMewtwo/crazycrystal) is a QOL hack of Pokemon Crystal, based on pret's [disassembly](github.com/pret/pokecrystal)
